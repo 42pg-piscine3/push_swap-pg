@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: joshtan <joshtan@student.42penang.edu.m    +#+  +:+       +#+        */
+/*   By: mdass-ka <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 15:41:28 by joshtan           #+#    #+#             */
-/*   Updated: 2026/11/07 12:46:23 by joshtan          ###   ########.fr       */
+/*   Updated: 2026/11/15 20:51:19 by mdass-ka         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,10 @@ int	main(int argc, char **argv)
 	if (params.bench)
 		print_bench(params.strategy, chaos);
 	size = stack_size(stack_a);
-	sort_three(&stack_a);
+	if (size == 3)
+		sort_three(&stack_a);
+	if (size == 4)
+		sort_four(&stack_a, &stack_b);
 	ft_printf("\nDisorder = %f\n", chaos);
 	ft_printf("Size = %d\n", size);
 	stack_free(&stack_a);

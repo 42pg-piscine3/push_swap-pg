@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: joshtan <joshtan@student.42penang.edu.m    +#+  +:+       +#+        */
+/*   By: mdass-ka <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 17:46:22 by mdass-ka          #+#    #+#             */
-/*   Updated: 2026/11/11 14:15:47 by mdass-ka         ###   ########.fr       */
+/*   Updated: 2026/11/15 20:41:58 by mdass-ka         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,5 +74,6 @@ void	sort_complex(t_stack **stack_a, t_stack **stack_b);
 void	sort_adaptive(t_stack **stack_a, t_stack **stack_b);
 void	print_bench(t_strategy strategy, double disorder);
 void	sort_three(t_stack **stack_a);
+void	sort_four(t_stack **stack_a, t_stack **stack_b);
 
 #endif
