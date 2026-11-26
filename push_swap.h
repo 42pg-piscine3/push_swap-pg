@@ -76,4 +76,9 @@ void	print_bench(t_strategy strategy, double disorder);
 void	sort_three(t_stack **stack_a);
 void	sort_four(t_stack **stack_a, t_stack **stack_b);
 
+int		*build_sorted_array(t_stack *a, int size);
+int		get_rank(int *sorted, int size, int value);
+int		ft_sqrt(int nb);
+void	sort_medium_chunk(t_stack **stack_a, t_stack **stack_b);
+
 #endif

@@ -25,6 +25,8 @@ SRCS        = ft_bench.c \
 	            ft_stack_utils.c \
 	            ft_strategy.c \
 	            ft_swap.c \
+				ft_medium_chunk.c \
+				ft_medium_utils.c \
 	            push_swap.c
 
 OBJS 		= $(SRCS:.c=.o)
